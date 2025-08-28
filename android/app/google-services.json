@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "968409031912",
+    "project_id": "guardian-app-7f802",
+    "storage_bucket": "guardian-app-7f802.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:968409031912:android:8e1e3f8d46ddcd69d9955d",
+        "android_client_info": {
+          "package_name": "com.example.new_guardian_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAiGCW7TkHV-HV-loa8NNUa22XEPnW5vbc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
